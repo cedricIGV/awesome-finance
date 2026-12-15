@@ -42,6 +42,7 @@ Am awesome collection of personal finance resources. Updated regularly.
  |[Count About](https://countabout.com/)|Syncs quicken or mint budgets to your phone in a new interface
  |[Money Dance](http://moneydance.com/)|Finance application for budgeting and banking
  |[Learnvest](https://www.learnvest.com/)|Finace planning software currently under overhaul
+ |[CinchDollars Free Calculators](https://www.cinchdollars.com/tools)|Free zero-login browser calculators for side-hustle hourly ROI, payout fees, and savings-to-cashout timelines
 # Newspapers
 | Link          | Description   |
 |:-------------:|:-------------:|
