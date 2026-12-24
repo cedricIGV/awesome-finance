@@ -42,6 +42,7 @@ Am awesome collection of personal finance resources. Updated regularly.
  |[Count About](https://countabout.com/)|Syncs quicken or mint budgets to your phone in a new interface
  |[Money Dance](http://moneydance.com/)|Finance application for budgeting and banking
  |[Learnvest](https://www.learnvest.com/)|Finace planning software currently under overhaul
+ |[HighYieldSavingsAccount.co](https://highyieldsavingsaccount.co/)|Free comparison of US high-yield savings accounts with APY rates, an interactive APY compound calculator, and bank reviews
 # Newspapers
 | Link          | Description   |
 |:-------------:|:-------------:|
